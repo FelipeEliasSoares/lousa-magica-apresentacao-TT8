@@ -11,8 +11,8 @@ O sistema permite detectar e acompanhar movimentos em tempo real, simulando uma 
 ## ⚙️ Requisitos
 
 > ⚠️ **Importante:**
-> Este projeto **não é compatível com o Python 3.13 ou superior**.
-> Utilize **Python 3.10, 3.11 ou 3.12** para garantir o funcionamento correto.
+> Este projeto **não é compatível com o Python 3.12 ou superior**.
+> Utilize **Python 3.10, 3.11** para garantir o funcionamento correto.
 
 ---
 
